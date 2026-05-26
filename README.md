@@ -30,7 +30,7 @@
 |--|--|
 | **Languages** | Python &middot; C &middot; TypeScript &middot; Java |
 | **Backend** | NestJS &middot; Spring Boot &middot; Apache Spark &middot; microservices &middot; BullMQ &middot; RabbitMQ |
-| **ML &amp; GPU** | NVIDIA Triton &middot; Nemotron &middot; CUDA &middot; OpenMP &middot; MPI &middot; H100 autoscaling |
+| **ML &amp; GPU** | NVIDIA Triton &middot; Nemotron &middot; CUDA &middot; H100 autoscaling |
 | **Cloud &amp; DevOps** | Kubernetes &middot; Azure AKS &middot; KEDA &middot; Helm &middot; ArgoCD &middot; Terraform &middot; Docker |
 | **Data** | PostgreSQL &middot; PostGIS &middot; MongoDB &middot; OpenSearch / Elasticsearch &middot; Redis |
 
